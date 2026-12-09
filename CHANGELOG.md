@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## 2.8.0
+
+### Updated
+
+- Refreshed project dependencies.
+- Bump `com.fasterxml.jackson:jackson-bom` from `2.22.3` to `2.23.0`.
+- Bump `io.github.jopenlibs:vault-java-driver` from `6.2.3` to `7.0.0`.
+- Bump `org.apache.maven.plugins:maven-surefire-plugin` from `3.6.0` to `3.6.1`.
+- Bump `org.bouncycastle:bcpkix-jdk18on` from `1.86` to `1.87`.
+- Bump `org.codehaus.mojo:versions-maven-plugin` from `2.22.0` to `2.25.3`.
+
 ## 2.7.0
 
 ### Updated
