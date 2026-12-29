@@ -4,6 +4,21 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/)
 and adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
+## 2.8.1
+
+### Updated
+
+- Override `commons-codec:commons-codec` to `1.23.0` to
+  address [CVE-2026-119078](https://www.mend.io/vulnerability-database/CVE-2026-119078/).
+- Override `org.apache.commons:commons-lang3` to `3.22.0` to
+  address [CVE-2026-159125](https://www.mend.io/vulnerability-database/CVE-2026-159125/).
+- Override `com.google.guava:guava` to `33.8.0-jre` to
+  address [CVE-2026-118042](https://www.mend.io/vulnerability-database/CVE-2026-118042/).
+- Update the Jackson BOM to `2.23.1` to
+  address [CVE-2026-110879](https://www.mend.io/vulnerability-database/CVE-2026-110879/).
+- Pin `org.bouncycastle:bcpkix-jdk18on` to `1.87` to
+  address [CVE-2026-103605](https://www.mend.io/vulnerability-database/CVE-2026-103605/).
+
 ## 2.8.0
 
 ### Updated
@@ -65,7 +80,8 @@ and adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 - Bump `org.apache.maven.plugins:maven-surefire-plugin` from `3.5.6` to `3.6.0`.
 - Bump `org.codehaus.mojo:versions-maven-plugin` from `2.21.0` to `2.22.0`.
 - Adds `com.fasterxml.jackson:jackson-bom` override to address [GHSA-72hv-8253-57qq](https://github.com/advisories/GHSA-72hv-8253-57qq).
-- Updates `org.bouncycastle:bcpkix-jdk18on` from `1.84` to `1.86` to address [CVE-2025-8916](https://www.cve.org/CVERecord?id=CVE-2025-8916).
+- Updates `org.bouncycastle:bcpkix-jdk18on` from `1.84` to `1.86` to
+  address [CVE-2025-8916](https://www.mend.io/vulnerability-database/CVE-2025-8916/).
 - Updates GitHub Actions workflow dependencies:
   - `actions/checkout` from `v6` to `v7`
   - `actions/setup-java` from `v5` to `v6`
@@ -87,7 +103,7 @@ and adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 ### Updated
 
-- overriding bcpkix-jdk18on to address [CVE-2025-8916](https://www.cve.org/CVERecord?id=CVE-2025-8916).
+- overriding bcpkix-jdk18on to address [CVE-2025-8916](https://www.mend.io/vulnerability-database/CVE-2025-8916/).
 
 ## 2.2.0
 
