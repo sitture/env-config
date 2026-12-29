@@ -8,16 +8,20 @@ and adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html).
 
 ### Updated
 
-- Override `commons-codec:commons-codec` to `1.23.0` to
+- Bump `commons-codec:commons-codec` from `1.22.1` to `1.23.0` to
   address [CVE-2026-119078](https://www.mend.io/vulnerability-database/CVE-2026-119078/).
-- Override `org.apache.commons:commons-lang3` to `3.22.0` to
+- Bump `org.apache.commons:commons-lang3` from `3.20.0` to `3.22.0` to
   address [CVE-2026-159125](https://www.mend.io/vulnerability-database/CVE-2026-159125/).
-- Override `com.google.guava:guava` to `33.8.0-jre` to
+- Bump `com.google.guava:guava` from `33.7.2-jre` to `33.8.0-jre` to
   address [CVE-2026-118042](https://www.mend.io/vulnerability-database/CVE-2026-118042/).
-- Update the Jackson BOM to `2.23.1` to
+- Bump `com.fasterxml.jackson:jackson-bom` from `2.23.0` to `2.23.1` to
   address [CVE-2026-110879](https://www.mend.io/vulnerability-database/CVE-2026-110879/).
-- Pin `org.bouncycastle:bcpkix-jdk18on` to `1.87` to
-  address [CVE-2026-103605](https://www.mend.io/vulnerability-database/CVE-2026-103605/).
+- Bump `org.wiremock:wiremock-standalone` from `3.13.2` to `3.13.3`.
+- Bump `org.apache.maven.plugins:maven-surefire-plugin` from `3.6.1` to `3.7.0`.
+- Bump `org.codehaus.mojo:versions-maven-plugin` from `2.25.3` to `2.26.0`.
+- Bump `org.apache.maven.plugins:maven-source-plugin` from `3.4.0` to `3.5.0`.
+- Document the existing `org.bouncycastle:bcpkix-jdk18on:1.87` pin for
+  [CVE-2026-103605](https://www.mend.io/vulnerability-database/CVE-2026-103605/).
 
 ## 2.8.0
 
